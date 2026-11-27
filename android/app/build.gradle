@@ -1,0 +1,20 @@
+plugins {
+    id "com.android.application"
+}
+
+android {
+    namespace "ee.alfredgames.shots2"
+    compileSdk 35
+
+    defaultConfig {
+        applicationId "ee.alfredgames.shots2"
+        minSdk 23
+        targetSdk 35
+        versionCode 47
+        versionName "2.45"
+    }
+}
+
+dependencies {
+    testImplementation "junit:junit:4.13.2"
+}
