@@ -4,10 +4,6 @@ ALFRED SHOT S2 is an offline Android duel game set in a dark server-room
 night shift. Play against an increasingly aggressive rival using a six-round
 chamber, health, usable items, and a fully local save system.
 
-![Main menu](screenshots/menu.png)
-
-![Game duel](screenshots/game.png)
-
 ## Download and install
 
 1. Copy [`AlfredShotS2.apk`](AlfredShotS2.apk) to an Android phone.
